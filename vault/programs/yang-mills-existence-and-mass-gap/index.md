@@ -26,7 +26,9 @@ For every compact simple gauge group G, a quantum Yang-Mills theory on R^4 exist
 ## Steps
 
 - [[programs/yang-mills-existence-and-mass-gap/pm-003-formalize|Formalize Yang-Mills Existence and Mass Gap in Lean 4]] `verified` · w20
+- [[programs/yang-mills-existence-and-mass-gap/frt_fa35f21f98aa|Push the frontier: Yang-Mills Existence and Mass Gap]] `verified` · w60
 - [[programs/yang-mills-existence-and-mass-gap/pm-003-frontier|Map barriers, subcases & attack frontier for Yang-Mills Existence and Mass Gap]] `verifying` · w30
+- [[programs/yang-mills-existence-and-mass-gap/task_7d83afb1ced0e716|Check area decay and a transfer gap in two-dimensional heat-kernel Yang–Mills]] `verified` · w10
 
 <!-- agihome:end -->
 

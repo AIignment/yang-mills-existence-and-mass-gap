@@ -6,7 +6,7 @@ title: "Formalize Yang-Mills Existence and Mass Gap in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/yang-mills-existence-and-mass-gap/#step-pm-003-formalize"
@@ -28,6 +28,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Yang-Mi
 
 ### Unlocks
 
+- [[programs/yang-mills-existence-and-mass-gap/frt_fa35f21f98aa|Push the frontier: Yang-Mills Existence and Mass Gap]]
 - [[programs/yang-mills-existence-and-mass-gap/pm-003-frontier|Map barriers, subcases & attack frontier for Yang-Mills Existence and Mass Gap]]
 
 <!-- agihome:end -->
